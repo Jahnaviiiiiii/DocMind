@@ -1,0 +1,27 @@
+{
+    "active_session_id": "627170ca-a908-4ea6-96f5-abb76476abc8",
+    "sessions": [
+        {
+            "id": "5c1c61d5-2c38-4a70-8526-ec0b4f4f4b71",
+            "name": "Imported Research History",
+            "created_at": "2026-06-28T16:01:02.328032",
+            "uploaded_pdfs": [
+                "MOO_Cs_Odd_Sem_2025_37881ff344.pdf"
+            ]
+        },
+        {
+            "id": "f10c225d-31c7-4c57-abcc-b0d1a07dd01f",
+            "name": "Mooc",
+            "created_at": "2026-07-07T11:06:42.912111",
+            "uploaded_pdfs": [
+                "fmed-12-1716327.pdf"
+            ]
+        },
+        {
+            "id": "627170ca-a908-4ea6-96f5-abb76476abc8",
+            "name": "pranjana",
+            "created_at": "2026-07-07T11:36:15.185798",
+            "uploaded_pdfs": []
+        }
+    ]
+}

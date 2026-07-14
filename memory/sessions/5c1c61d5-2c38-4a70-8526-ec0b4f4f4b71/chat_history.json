@@ -1,0 +1,31 @@
+[
+    {
+        "timestamp": "2026-07-07T11:02:37.716512",
+        "search_mode": "Web Search",
+        "question": "tell me about current situation of iran",
+        "response": "### Current Situation in Iran\nThe current situation in Iran appears to be highly volatile, with millions of Iranians mourning the loss of their supreme leader, Ayatollah Ali Khamenei, and some calling for revenge [Reuters](https://www.reuters.com/). The situation is expected to escalate further, with even larger crowds anticipated on Monday [60 Minutes](https://www.cbsnews.com/shows/60_minutes/).\n\n#### Conflict and Retaliation\nIran has been involved in a series of conflicts, including attacks on Bahrain and Kuwait, following US strikes [The Associated Press](https://apnews.com/). The country has also threatened to halt talks, indicating a significant escalation in tensions [The Associated Press](https://apnews.com/).\n\n#### Regional War Risks\nThe situation in Iran is not only a domestic issue but also has regional implications, with risks of a larger conflict involving the US, Israel, and other countries in the region [Reuters](https://www.reuters.com/). The conflict has also led to concerns about oil market shocks and nuclear threats [60 Minutes](https://www.cbsnews.com/shows/60_minutes/).\n\n#### News Coverage\nFor the latest news and analysis on the situation in Iran, several sources are available, including [Reuters](https://www.reuters.com/), [60 Minutes](https://www.cbsnews.com/shows/60_minutes/), and [The Associated Press](https://apnews.com/). These sources provide in-depth coverage of the conflict, including updates on the ground, analysis from experts, and insights into the potential consequences of the situation.\n\nOverall, the current situation in Iran is complex and rapidly evolving, with significant implications for the region and the world. It is essential to stay informed through reputable news sources to understand the developments and potential outcomes.",
+        "sources": [
+            "https://www.nbcnews.com/iran",
+            "https://www.reuters.com/world/iran",
+            "https://www.youtube.com/watch?v=7BgTmwbHYE0",
+            "https://www.iranintl.com/en",
+            "https://apnews.com/hub/iran"
+        ],
+        "is_report": false
+    },
+    {
+        "timestamp": "2026-07-07T11:04:35.481105",
+        "search_mode": "Hybrid Search",
+        "question": "which all subjects can i opt as jiit student 3rd year if I have maths/science elective and I want to take their mooc",
+        "response": "### Available MOOC Courses for JIIT Students\nAs a 3rd-year JIIT student with a maths/science elective, you can opt for various MOOC courses available on the NPTEL platform. According to the provided document, `[GUIDELINES- MOOCs.pdf]`, the following courses are available:\n\n#### Department of Biotech\n* BIOPHARMACEUTICS AND PHARMACOKINETICS (15B1NBT831) - 3 credits, equivalent to Pharmacognosy and Phytochemistry on NPTEL `[GUIDELINES- MOOCs.pdf]`\n* BIO-COMPUTING AND APPLICATIONS (17B1NBT739) - 3 credits, equivalent to Next Generation Sequencing Technologies: Data Analysis and Applications on NPTEL `[GUIDELINES- MOOCs.pdf]`\n* BIOFORMULATIONS (20M32BT212) - 3 credits, equivalent to Availability and Management of on NPTEL `[GUIDELINES- MOOCs.pdf]`\n\n#### Department of CA\n* CLOUD COMPUTING AND DEPLOYMENT (24M12CA112) - 3 credits, equivalent to Cloud Computing on NPTEL `[GUIDELINES- MOOCs.pdf]`\n* FUNDAMENTALS OF ARTIFICIAL INTELLIGENCE (23B12CA211) - no equivalent course mentioned in the document\n\nTo enroll in these courses, you can visit the NPTEL website and follow the instructions provided in the document `[GUIDELINES- MOOCs.pdf]`. You can also refer to the NPTEL website for more information on the courses and their availability.\n\nAccording to the NPTEL website `[https://nptel.ac.in/]`, these courses are available, and you can enroll in them as per the schedule mentioned in the document.\n\nIn contrast, a web search on `[https://onlinecourses.nptel.ac.in/]` provides more information on the courses and the enrollment process. However, the web search results do not provide any conflicting information with the document.\n\nTherefore, as a 3rd-year JIIT student with a maths/science elective, you can opt for the above-mentioned MOOC courses available on the NPTEL platform.\n\nPlease note that the availability of courses and the enrollment process may be subject to change, and it is recommended to check the NPTEL website and the JIIT website for the latest information.\n\n### Clarification\nIf you have any further questions or need clarification on the courses or the enrollment process, please feel free to ask. \n\n### Sources\n* `[GUIDELINES- MOOCs.pdf]`\n* `[https://nptel.ac.in/]`\n* `[https://onlinecourses.nptel.ac.in/]`",
+        "sources": [
+            "MOO_Cs_Odd_Sem_2025_37881ff344.pdf",
+            "https://www.jiit.ac.in/uploads/28_AC_18_Dec25_bc04cc59c8.pdf",
+            "https://collegedunia.com/university/25953-jaypee-institute-of-information-technology-university-jiit-noida/bachelor-of-technology-btech-lateral-mathematics-and-computing-18522",
+            "https://www.jiit.ac.in/prospective-student/ug-programmes/b-tech/b-tech-in-mathematics-and-computing",
+            "https://www.jiit.ac.in/uploads/Summer_Sem_2026_a86e58e112.pdf",
+            "https://www.scribd.com/document/972825459/Mooc-Courses-for-Backlog-of-Odd-Sem"
+        ],
+        "is_report": false
+    }
+]
